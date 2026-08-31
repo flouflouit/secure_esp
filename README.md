@@ -1,3 +1,5 @@
+
+
 # secure_esp
 
 Secure designed ESP32 Framework with Update Over the Air (OTA), flash encryption, signed firmeware verification, MQTT and non-volatile storage. It can be used for all kinds of IoT development projects, which consider a secure base. For this project an ESP-WROOM-32 is used.
@@ -195,7 +197,7 @@ After executing this command the firmware binary can be found under: ```~/esp/se
 
 
 ### Update Server
-If not already done, generate the files update_cert.pem and update_cert.pem with the [certificate_creation.sh](https://github.com/flouflouit/secure_esp/blob/main/scripts/certificate_creation.sh) script.
+If not already done, generate the files update_cert.pem and update_key.pem with the [certificate_creation.sh](https://github.com/flouflouit/secure_esp/blob/main/scripts/certificate_creation.sh) script.
 
 After that, these files have to be copied in one folder with the binary of the firmware. To start the update server the following command is used:
 
@@ -226,12 +228,3 @@ idf.py -p [port] encrypted-flash monitor
 If following error message occurs it is helpfull to press the Boot button on the ESP32 while flashing:
 
 ![flash-error](/images/flash-error.png)
-
-
-
-
-
-
-
-
-
